@@ -12,7 +12,7 @@
   "description": "",
   "dependencies": {
     "@apollo/server": "^4.9.5",
-    "express": "^4.22.2",
+    "express": "^5.2.1",
     "graphql-ws": "^5.14.0",
     "ws": "^8.20.1",
     "graphql-subscriptions": "^2.0.0",
